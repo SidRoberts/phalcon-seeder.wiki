@@ -1,0 +1,16 @@
+| Name                               |
+| ---------------------------------- |
+| seeder:beforeCreateTable           |
+| seeder:afterCreateTable            |
+| seeder:beforeCreateModelIndexes    |
+| seeder:afterCreateModelIndexes     |
+| seeder:beforeCreateModelReferences |
+| seeder:afterCreateModelReferences  |
+| seeder:beforeCreateModelData       |
+| seeder:afterCreateModelData        |
+| seeder:beforeDropModelReferences   |
+| seeder:afterDropModelReferences    |
+| seeder:beforeTruncateTable         |
+| seeder:afterTruncateTable          |
+| seeder:beforeDropTable             |
+| seeder:afterDropTable              |
