@@ -43,10 +43,30 @@ use Phalcon\Mvc\Model;
 /**
  * @Index("emailAddress", ["emailAddress"])
  *
- * @Reference("Users_userID", {referencedTable="Posts", columns=["userID"], referencedColumns=["userID"]})
+ * @Reference(
+ *     "Users_userID",
+ *     {
+ *         referencedTable="Posts",
+ *         columns=["userID"],
+ *         referencedColumns=["userID"]
+ *     }
+ * )
  *
- * @Data({userID=1, emailAddress="sid1@sidroberts.co.uk", password="S3CR3T"})
- * @Data({userID=2, emailAddress="sid2@sidroberts.co.uk", password="P4SSW0RD"})
+ * @Data(
+ *     {
+ *         userID=1,
+ *         emailAddress="sid1@sidroberts.co.uk",
+ *         password="S3CR3T"
+ *     }
+ * )
+ *
+ * @Data(
+ *     {
+ *         userID=2,
+ *         emailAddress="sid2@sidroberts.co.uk",
+ *         password="P4SSW0RD"
+ *     }
+ * )
  *
  * @DataJson("http://my-website.com/path/to/some/data.json")
  */
